@@ -35,7 +35,7 @@ python gamehub.py
 
 ## 📌 Project Status
 
-**Version:** 1.0.0  
+**Version:** 0.41 
 **Status:** Early Development
 
 GameHub is an independent project under active development. More features and improvements are planned.
