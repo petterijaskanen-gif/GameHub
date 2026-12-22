@@ -1,4 +1,4 @@
-# GameHub v0.41 — GOATED EDITION
+# GameHub v3.1
 
 A dark desktop game launcher built with Python, CustomTkinter and Pillow.
 
